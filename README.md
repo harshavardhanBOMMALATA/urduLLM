@@ -2,6 +2,8 @@
 
 This repository contains the implementation notebooks developed for the M.Tech research project on AI-driven Urdu poetry generation. The project integrates dataset preparation, Small Language Model (SLM) fine-tuning, Retrieval-Augmented Generation (RAG), Large Language Model (LLM) inference, dataset analysis, and evaluation metrics.
 
+Report : https://drive.google.com/file/d/16cjIoNzG2OnFzrFCgT_mwJx5XHzJOm3n/view?usp=sharing
+
 ---
 
 # Google Colab Notebooks
